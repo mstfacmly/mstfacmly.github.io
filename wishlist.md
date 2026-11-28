@@ -19,6 +19,7 @@ You can support me financially through these means
 * [Iwata Revolution HP-CR airbrush](https://www.coastairbrush.com/proddetail.asp?prod=Revolution_HP-CR) + [Coast Airbrush Battery Operated Compressor](https://www.coastairbrush.com/proddetail.asp?prod=Coast_Airbrush_Battery_Operated_Compressor)
 * [Line 6 Powercab CL 212](https://www.long-mcquade.com/482145/Guitars/Amps/Line-6/Powercab-CL-212-Guitar-Speaker-System.htm)
 * [Spark Mini](https://ca.positivegrid.com/products/spark-mini?variant=43337981984802) - Portable guitar amp
+* [PINECIL](https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/) — USB-powered Soldering Iron
 * [Austrian Audio Hi-X15](http://economik.com/austrian-audio/hi-x15/)
 * [Jonas Blade 8" Chef's knife](https://jonasblade.com/product/8-chefs-knife/)
 * [Tokuseï Nobunaga, Santoku 180mm](https://www.lemouleur.com/couteaujaponais/tokusei-nobunaga-gyuto-180)
@@ -29,6 +30,7 @@ You can support me financially through these means
 * [Bertello Outdoor Pizza Oven](https://ca.bertello.com/collections/products)
 * [Nala Bars Combo](https://nalamoves.shop/products/nala-bars-combo)
 * [Raspberri Pi3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus)
+* [Silhouette CAMEO5α - Classic White](https://www.silhouetteamerica.com/silhouette-cameo-5-alpha)
 * [Osmo Mobile 7p](https://store.dji.com/ca/product/osmo-mobile-7p)
 {%comment%}
 * [GuliKit Switch Joycon replacement](https://www.amazon.ca/dp/B0BPS1ZW1H)
@@ -65,6 +67,7 @@ You can support me financially through these means
 
 #### Politics
 
+* [My Voice Cannot Be Bombed](https://www.iskrabooks.org/books/p/my-voice-cannot-be-bombed) — Yahya al Hamarna
 * [The Managed Heart](https://shop.librairieleuguelionne.com/item/bFRIIM_NfwZdEX_bNVXGUg) - Commercialization of Human Feeling - Arlie Russell Hochschild  
 * [On Zionist Literature](https://www.ebb-magazine.com/books/p/on-zionist-literature) - Ghassan Kanafani
 * [Occupied by Memory: The Intifada Generation and the Palestinian State of Emergency](https://mtlshop.drawnandquarterly.com/?q=h.reports.iv&eisbn=DPbziv2lOhv9A4uw8W-2Ew) - Ghassan Kanafani
